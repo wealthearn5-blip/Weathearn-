@@ -1,0 +1,8 @@
+{
+  "name": "WealthEarn Pro",
+  "description": "Premium micro-investment platform. Earn Wealth Coins through secure, tiered investment strategies.",
+  "version": "1.0.0",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
